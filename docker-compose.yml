@@ -15,7 +15,7 @@ services:
       MODS: /extra-mods
       TYPE: MODRINTH
       MODRINTH_MODPACK: "homestead"
-      MEMORY: "8G"
+      MEMORY: ${MEMORY}
     volumes:
       - ./data:/data
       - ./extra-mods:/extra-mods:ro
